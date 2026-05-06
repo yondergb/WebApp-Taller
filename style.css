@@ -1,0 +1,52 @@
+body {
+  font-family: Arial;
+  background: #0f172a;
+  color: white;
+}
+
+.container {
+  max-width: 500px;
+  margin: auto;
+  text-align: center;
+  padding: 20px;
+}
+
+.top-bar {
+  display:flex;
+  justify-content:space-between;
+}
+
+input, button {
+  width: 100%;
+  padding: 10px;
+  margin: 5px 0;
+}
+
+button {
+  background: green;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+
+.btn-logout {
+  background: red;
+}
+
+table {
+  width: 100%;
+  margin-top: 10px;
+}
+
+th, td {
+  border-bottom: 1px solid #ccc;
+  padding: 5px;
+}
+
+.mensaje {
+  color: red;
+}
+
+.contador {
+  color: cyan;
+}
