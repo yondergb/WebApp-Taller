@@ -14,11 +14,12 @@ window.addEventListener("DOMContentLoaded", () => {
 });
 
 function login() {
-  if (user.value === "admin" && pass.value === "12345") {
+  if (user.value === "admin" && pass.value === "C1ervo3@1") {
     sessionStorage.setItem("auth", "true");
     location.reload();
   } else {
-    alert("Incorrecto");
+    Swal.fire("ERROR", "Datos Incorrectos", "error");
+    // alert("Incorrecto");
   }
 }
 

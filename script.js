@@ -52,7 +52,7 @@ form.addEventListener("submit", async (e) => {
   const result = await res.json();
 
   if (result.error) {
-    Swal.fire("Error", result.error, "error");
+    Swal.fire("ERROR Número de Cédula", result.error, "error");
   } else {
     Swal.fire("OK", "Inscripción exitosa", "success");
     form.reset();

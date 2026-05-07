@@ -25,10 +25,10 @@
 
   <form id="formulario">
 
-    <input type="text" id="nombres" placeholder="Nombres" required>
-    <input type="text" id="apellidos" placeholder="Apellidos" required>
-    <input type="text" id="cedula" placeholder="Cédula" required>
-    <input type="text" id="telefono" placeholder="Teléfono" required>
+    <input type="text" pattern="[A-Za-zñÑáéíóúÁÉÍÓÚ\s]+"title="Solo se permiten letras y espacios" id="nombres" placeholder="Nombres" required>
+    <input type="text" pattern="[A-Za-zñÑáéíóúÁÉÍÓÚ\s]+"title="Solo se permiten letras y espacios" id="apellidos" placeholder="Apellidos" required>
+    <input type="text" pattern="[0-9]*" title="Por favor, ingrese solo números" id="cedula" placeholder="Cédula" required>
+    <input type="text" pattern="[0-9]*" title="Por favor, ingrese solo números" id="telefono" placeholder="Teléfono" required>
 
     <label>Fecha de Nacimiento</label>
     <input type="date" id="fechaNacimiento" required>
@@ -39,7 +39,7 @@
 
   <div class="img">
     <img id="logo" src="https://i.ibb.co/Z6gtJdS7/Logo-SD.jpg">
-    <h1>Sala Digital</h1>
+    <h1>Sala Digital <br> José de San Martín</h1> 
   </div>
 
 </div>
